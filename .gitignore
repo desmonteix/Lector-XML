@@ -1,0 +1,11 @@
+# Repositorio público: solo lo que Easypanel necesita para construir el servicio.
+# Fuera: tests/ (datos reales de proveedores), n8n/, docker-compose.yml y cachés.
+/*
+!/.gitignore
+!/.dockerignore
+!/Dockerfile
+!/requirements.txt
+!/lector_xml.py
+!/generar_listado.py
+!/servicio.py
+!/README.md
